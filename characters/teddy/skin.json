@@ -1,0 +1,115 @@
+{
+  "id": "teddy",
+  "note": "Teddy v2, drawn from the character spec (teddy_design.py). SVG parts rendered at 2x. All numbers are in each part image's own pixels; the game scales the character to the standard height.",
+  "hipHeight": 140,
+  "joints": {
+    "neck": [
+      0,
+      -216
+    ],
+    "shoulderBack": [
+      -116,
+      -176
+    ],
+    "shoulderFront": [
+      116,
+      -176
+    ],
+    "hipBack": [
+      -76,
+      0
+    ],
+    "hipFront": [
+      76,
+      0
+    ]
+  },
+  "parts": {
+    "torso": {
+      "image": "parts/torso.svg",
+      "size": [
+        360,
+        304
+      ],
+      "pivot": [
+        180,
+        248
+      ]
+    },
+    "head": {
+      "image": "parts/head.svg",
+      "size": [
+        400,
+        368
+      ],
+      "pivot": [
+        200,
+        304
+      ]
+    },
+    "armFront": {
+      "image": "parts/arm.svg",
+      "size": [
+        120,
+        224
+      ],
+      "pivot": [
+        60,
+        52
+      ]
+    },
+    "armBack": {
+      "image": "parts/arm.svg",
+      "size": [
+        120,
+        224
+      ],
+      "pivot": [
+        60,
+        52
+      ],
+      "shade": 0.82
+    },
+    "legFront": {
+      "image": "parts/leg.svg",
+      "size": [
+        160,
+        188
+      ],
+      "pivot": [
+        68,
+        44
+      ]
+    },
+    "legBack": {
+      "image": "parts/leg.svg",
+      "size": [
+        160,
+        188
+      ],
+      "pivot": [
+        68,
+        44
+      ],
+      "shade": 0.82
+    }
+  },
+  "face": {
+    "eyes": [
+      [
+        142,
+        212
+      ],
+      [
+        258,
+        212
+      ]
+    ],
+    "eyeSize": 18,
+    "mouth": [
+      200,
+      322
+    ],
+    "mouthSize": 36
+  }
+}

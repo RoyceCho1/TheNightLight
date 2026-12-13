@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="272" viewBox="0 0 220 272">
+  <defs>
+    <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb6ff"/><stop offset="1" stop-color="#3d7fe0"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9d6"/><stop offset="1" stop-color="#f7cfb0"/></linearGradient>
+  </defs>
+  <!-- legs -->
+  <rect x="78" y="214" width="22" height="46" rx="10" fill="#fff" stroke="#3b2a50" stroke-width="6"/>
+  <rect x="120" y="214" width="22" height="46" rx="10" fill="#fff" stroke="#3b2a50" stroke-width="6"/>
+  <path d="M81 228 H97 M81 242 H97 M123 228 H139 M123 242 H139" stroke="#e8414f" stroke-width="6"/>
+  <ellipse cx="86" cy="262" rx="20" ry="9" fill="#e8414f" stroke="#3b2a50" stroke-width="6"/>
+  <ellipse cx="134" cy="262" rx="20" ry="9" fill="#e8414f" stroke="#3b2a50" stroke-width="6"/>
+  <!-- arms -->
+  <path d="M62 150 Q34 170 40 196" stroke="#3b2a50" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <path d="M62 150 Q34 170 40 196" stroke="#ffe0c7" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M158 150 Q186 170 180 196" stroke="#3b2a50" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <path d="M158 150 Q186 170 180 196" stroke="#ffe0c7" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- dress -->
+  <path d="M74 132 H146 L176 222 Q110 238 44 222 Z" fill="url(#dress)" stroke="#3b2a50" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M52 212 Q110 228 168 212" stroke="#fff" stroke-width="6" fill="none" stroke-dasharray="10 8"/>
+  <polygon points="110,160 116,174 131,175 119,184 123,199 110,190 97,199 101,184 89,175 104,174" fill="#ffd23f" stroke="#3b2a50" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M80 134 Q110 156 140 134 Q130 126 110 140 Q90 126 80 134 Z" fill="#fff" stroke="#3b2a50" stroke-width="5" stroke-linejoin="round"/>
+  <!-- hair back -->
+  <path d="M40 80 Q30 140 52 150 Q50 120 58 100 Z M180 80 Q190 140 168 150 Q170 120 162 100 Z" fill="#ff8a3d" stroke="#3b2a50" stroke-width="5" stroke-linejoin="round"/>
+  <!-- head -->
+  <circle cx="110" cy="80" r="62" fill="url(#face)" stroke="#3b2a50" stroke-width="6"/>
+  <!-- yarn hair -->
+  <path d="M50 70 Q52 18 110 16 Q168 18 170 70 Q150 44 130 52 Q120 34 104 50 Q86 36 72 56 Q60 52 50 70 Z" fill="#ff8a3d" stroke="#3b2a50" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M70 36 Q90 24 112 26" stroke="#ffc08a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- bow -->
+  <path d="M150 30 L172 16 L176 44 Z M150 30 L132 12 L128 40 Z" fill="#ff7aa8" stroke="#3b2a50" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="151" cy="29" r="8" fill="#ff7aa8" stroke="#3b2a50" stroke-width="5"/>
+  <!-- button eyes (looking right) -->
+  <circle cx="104" cy="82" r="11" fill="#3b2a50"/><circle cx="142" cy="82" r="11" fill="#3b2a50"/>
+  <circle cx="108" cy="78" r="4" fill="#fff"/><circle cx="146" cy="78" r="4" fill="#fff"/>
+  <circle cx="90" cy="102" r="10" fill="#ff9eb0" opacity="0.8"/><circle cx="158" cy="102" r="9" fill="#ff9eb0" opacity="0.8"/>
+  <path d="M112 106 Q124 118 136 106" stroke="#3b2a50" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>

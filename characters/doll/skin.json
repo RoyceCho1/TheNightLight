@@ -1,0 +1,54 @@
+{
+  "id": "doll",
+  "note": "All numbers are in each part image's own pixels. The game scales the character to the standard height by itself. pivot = the joint a part turns around; joints = offsets from the hip centre; hipHeight = hip centre above the soles. face = eye/mouth centres on the head image, used to draw every expression.",
+  "hipHeight": 56,
+  "joints": {
+    "neck": [0, -82],
+    "shoulderBack": [-42, -70],
+    "shoulderFront": [42, -70],
+    "hipBack": [-21, 0],
+    "hipFront": [21, 0],
+    "back": [-34, -56],
+    "hat": [-6, -104]
+  },
+  "parts": {
+    "torso": {
+      "image": "parts/torso.svg",
+      "size": [170, 120],
+      "pivot": [85, 90]
+    },
+    "head": {
+      "image": "parts/head.svg",
+      "size": [170, 150],
+      "pivot": [85, 132]
+    },
+    "armFront": {
+      "image": "parts/arm.svg",
+      "size": [34, 76],
+      "pivot": [17, 12]
+    },
+    "armBack": {
+      "image": "parts/arm.svg",
+      "size": [34, 76],
+      "pivot": [17, 12],
+      "shade": 0.82
+    },
+    "legFront": {
+      "image": "parts/leg.svg",
+      "size": [48, 68],
+      "pivot": [22, 6]
+    },
+    "legBack": {
+      "image": "parts/leg.svg",
+      "size": [48, 68],
+      "pivot": [22, 6],
+      "shade": 0.82
+    }
+  },
+  "face": {
+    "eyes": [[79, 80], [117, 80]],
+    "eyeSize": 11,
+    "mouth": [99, 108],
+    "mouthSize": 24
+  }
+}

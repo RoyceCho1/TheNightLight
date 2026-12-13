@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="120" viewBox="0 0 170 120">
+  <defs><linearGradient id="dress" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc0ff"/><stop offset="1" stop-color="#3a78d8"/></linearGradient>
+  <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1d3f8a" stop-opacity="0.35"/><stop offset="0.35" stop-color="#1d3f8a" stop-opacity="0"/></linearGradient></defs>
+  <path d="M49 6 H121 L151 96 Q85 112 19 96 Z" fill="url(#dress)" stroke="#3b2a50" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M49 6 H121 L151 96 Q85 112 19 96 Z" fill="url(#side)"/>
+  <path d="M27 86 Q85 102 143 86" stroke="#fff" stroke-width="6" fill="none" stroke-dasharray="10 8"/>
+  <polygon points="85,34 91,48 106,49 94,58 98,73 85,64 72,73 76,58 64,49 79,48" fill="#ffd23f" stroke="#3b2a50" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M55 8 Q85 30 115 8 Q105 0 85 14 Q65 0 55 8 Z" fill="#fff" stroke="#3b2a50" stroke-width="5" stroke-linejoin="round"/>
+</svg>

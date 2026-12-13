@@ -1,0 +1,26 @@
+{
+  "id": "sample-bear",
+  "note": "Test character for swapping: PNG parts at a different resolution and shape than the doll, no hat/back joints, no hand-drawn faces. Everything else is fitted automatically.",
+  "hipHeight": 58,
+  "joints": {
+    "neck": [0, -108],
+    "shoulderBack": [-74, -84],
+    "shoulderFront": [74, -84],
+    "hipBack": [-38, -4],
+    "hipFront": [38, -4]
+  },
+  "parts": {
+    "torso": { "image": "parts/torso.png", "pivot": [95, 138] },
+    "head": { "image": "parts/head.png", "pivot": [165, 248] },
+    "armFront": { "image": "parts/arm.png", "pivot": [32, 24] },
+    "armBack": { "image": "parts/arm.png", "pivot": [32, 24], "shade": 0.82 },
+    "legFront": { "image": "parts/leg.png", "pivot": [36, 22] },
+    "legBack": { "image": "parts/leg.png", "pivot": [36, 22], "shade": 0.82 }
+  },
+  "face": {
+    "eyes": [[120, 138], [210, 138]],
+    "eyeSize": 14,
+    "mouth": [165, 204],
+    "mouthSize": 44
+  }
+}
